@@ -55,7 +55,6 @@ Bots2D یک فریم‌ورک سبک، مدولار و قابل توسعه بر�
 bash
 Copy
 Edit
-git clone --recursive -j8 https://github.com/artfulbytes/bots2d
 اگر قبلاً بدون --recursive کلون کرده‌اید:
 
 bash
